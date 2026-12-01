@@ -1,3 +1,5 @@
+import * as Sentry from '@sentry/react'
+import { useEffect } from 'react'
 import { Link, type ErrorComponentProps } from '@tanstack/react-router'
 import { Card } from './Card'
 import { Hello } from './Hello'
@@ -30,5 +32,8 @@ export function NotFoundScreen() {
 
 /** Shown when a route fails to load or render. */
 export function RouteErrorScreen({ error }: ErrorComponentProps) {
+  useEffect(() => {
+    Sentry.captureException(error)
+  }, [error])
   return <Screen title="Algo salió mal" message={thrownErrorMessage(error, 'Intenta de nuevo en un momento.')} />
 }

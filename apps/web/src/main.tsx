@@ -1,4 +1,5 @@
 import { StrictMode } from 'react'
+import * as Sentry from '@sentry/react'
 import { createRoot } from 'react-dom/client'
 import { RouterProvider, createRouter } from '@tanstack/react-router'
 import { QueryClientProvider } from '@tanstack/react-query'
@@ -11,6 +12,10 @@ import { initTheme } from './lib/theme'
 import './index.css'
 
 initTheme()
+
+if (import.meta.env.VITE_SENTRY_DSN) {
+  Sentry.init({ dsn: import.meta.env.VITE_SENTRY_DSN, environment: import.meta.env.MODE })
+}
 
 // A malformed percent-escape (/%E0%A4%A) makes the router's URL decoding throw
 // before anything renders: send those to the home screen instead of a blank page.

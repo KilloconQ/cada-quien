@@ -47,6 +47,8 @@ const envSchema = z.object({
   APNS_TEAM_ID: optionalSecret,
   APNS_BUNDLE_ID: z.string().trim().min(1).default('app.cadaquien.ios'),
   APNS_PRIVATE_KEY: optionalSecret,
+  // Error reporting. Blank = Sentry off.
+  SENTRY_DSN: optionalSecret,
   // Comma-separated emails that never pay (free for now). Registration is open to everyone.
   ALLOWED_EMAILS: emailList,
   // Comma-separated emails that may open /api/admin.
