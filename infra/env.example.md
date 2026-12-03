@@ -54,6 +54,11 @@ VAPID_PUBLIC_KEY=
 VAPID_PRIVATE_KEY=
 VAPID_SUBJECT=mailto:soporte@finance-tdah.local
 
+# Sentry (opcional). DSN del api y DSN del web (proyectos distintos); vacío = apagado.
+# El del web entra al build: hay que rebuildear el web si lo cambiás.
+SENTRY_DSN=
+WEB_SENTRY_DSN=
+
 # --- Push nativo del iPhone (APNs) --- OPCIONAL
 # Hace falta una cuenta de Apple Developer. Si quedan vacías, la app de iOS funciona igual pero sin notificaciones.
 # En developer.apple.com > Keys, creá una clave con "Apple Push Notifications service (APNs)" y descargá el .p8.

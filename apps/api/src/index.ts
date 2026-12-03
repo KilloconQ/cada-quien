@@ -1,3 +1,4 @@
+import * as Sentry from '@sentry/bun'
 import { Hono } from 'hono'
 import { cors } from 'hono/cors'
 import { requestId } from 'hono/request-id'
@@ -26,6 +27,8 @@ import { calendarRoute } from './routes/calendar'
 import { incomesRoute } from './routes/incomes'
 import { notificationRulesRoute } from './routes/notification-rules'
 import { startDailyReminders } from './services/daily-reminder'
+
+if (env.SENTRY_DSN) Sentry.init({ dsn: env.SENTRY_DSN, environment: env.NODE_ENV })
 
 const app = new Hono<{ Variables: { requestId: string } }>()
 
@@ -89,6 +92,7 @@ app.onError((err, c) => {
     })
     return mapped
   }
+  Sentry.captureException(err, { tags: { requestId: c.get('requestId') } })
   logger.error('unhandled', {
     requestId: c.get('requestId'),
     method: c.req.method,
