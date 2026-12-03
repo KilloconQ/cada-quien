@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.1.6](https://github.com/KilloconQ/finance-tdah/compare/v0.1.5...v0.1.6) (2026-12-03)
+
+
+### Features
+
+* report errors to Sentry in api and web ([#68](https://github.com/KilloconQ/finance-tdah/issues/68)) ([2bed82b](https://github.com/KilloconQ/finance-tdah/commit/2bed82b4bdc8edbe31b836034997870834b8d21d))
+
 ## [0.1.5](https://github.com/KilloconQ/finance-tdah/compare/v0.1.4...v0.1.5) (2026-11-25)
 
 
