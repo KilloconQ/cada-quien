@@ -1,5 +1,5 @@
 {
-  "name": "@cada-quien/web",
+  "name": "@finance-tdah/web",
   "private": true,
   "version": "0.0.1",
   "type": "module",
@@ -13,7 +13,7 @@
     "test:watch": "vitest"
   },
   "dependencies": {
-    "@cada-quien/shared": "workspace:*",
+    "@finance-tdah/shared": "workspace:*",
     "@fontsource-variable/geist": "^5.3.0",
     "@fontsource-variable/geist-mono": "^5.3.0",
     "@sentry/react": "^11.17.0",

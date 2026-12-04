@@ -1,6 +1,6 @@
 import { z } from 'zod'
 import { queryOptions } from '@tanstack/react-query'
-import { goalSchema } from '@cada-quien/shared/schemas'
+import { goalSchema } from '@finance-tdah/shared/schemas'
 import { fetchValidated } from '@/lib/api'
 
 export const goalsQueryOptions = () =>

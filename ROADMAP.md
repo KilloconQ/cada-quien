@@ -1,4 +1,4 @@
-# Roadmap — cada-quien
+# Roadmap — finance-tdah
 
 Ordenado por prioridad, no por fecha. Basado en lo que ya existe en el repo (código, `odd/tasks/`, `AVANCE-2026-07-19.md`, `DESIGN.md`) y en decisiones ya tomadas con el usuario. Se actualiza a mano cuando cambia el foco.
 

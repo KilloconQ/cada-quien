@@ -1,6 +1,6 @@
 import { z } from 'zod'
 import { queryOptions } from '@tanstack/react-query'
-import { calendarResponseSchema, incomeSchema, notificationRulesResponseSchema } from '@cada-quien/shared/schemas'
+import { calendarResponseSchema, incomeSchema, notificationRulesResponseSchema } from '@finance-tdah/shared/schemas'
 import { fetchValidated } from '@/lib/api'
 
 // Always refetch on mount: subscriptions and accounts change what the calendar shows and don't know about this key.

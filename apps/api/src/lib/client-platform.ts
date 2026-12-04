@@ -1,4 +1,4 @@
-import { clientPlatformSchema, type ClientPlatform } from '@cada-quien/shared/schemas'
+import { clientPlatformSchema, type ClientPlatform } from '@finance-tdah/shared/schemas'
 
 /** The app says which client it is with `X-Client-Platform`; browsers and anything unknown count as web. */
 export function clientPlatform(header: string | undefined): ClientPlatform {

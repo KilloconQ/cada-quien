@@ -6,7 +6,7 @@ import {
   createGoalSchema,
   idParamSchema,
   updateGoalSchema,
-} from '@cada-quien/shared/schemas'
+} from '@finance-tdah/shared/schemas'
 import { db, schema } from '../db/client'
 import { sessionMiddleware, type SessionVariables } from '../middleware/session'
 import { sendPushToUser } from '../services/push-sender'

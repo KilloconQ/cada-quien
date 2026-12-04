@@ -10,7 +10,7 @@ importers:
 
   apps/api:
     dependencies:
-      '@cada-quien/shared':
+      '@finance-tdah/shared':
         specifier: workspace:*
         version: link:../../packages/shared
       '@hono/zod-validator':
@@ -62,7 +62,7 @@ importers:
 
   apps/web:
     dependencies:
-      '@cada-quien/shared':
+      '@finance-tdah/shared':
         specifier: workspace:*
         version: link:../../packages/shared
       '@fontsource-variable/geist':

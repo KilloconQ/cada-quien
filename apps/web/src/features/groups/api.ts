@@ -5,7 +5,7 @@ import {
   groupInvitationListSchema,
   groupListSchema,
   type CreateSharedExpenseInput,
-} from '@cada-quien/shared/schemas'
+} from '@finance-tdah/shared/schemas'
 import { api, fetchValidated } from '@/lib/api'
 
 export const groupsQueryOptions = () =>

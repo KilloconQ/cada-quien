@@ -1,6 +1,6 @@
 import { z } from 'zod'
 import { queryOptions } from '@tanstack/react-query'
-import { cardStatementSchema, financialAccountSchema } from '@cada-quien/shared/schemas'
+import { cardStatementSchema, financialAccountSchema } from '@finance-tdah/shared/schemas'
 import { fetchValidated } from '@/lib/api'
 
 export const accountsQueryOptions = () =>

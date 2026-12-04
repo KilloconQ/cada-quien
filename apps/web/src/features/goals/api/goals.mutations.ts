@@ -1,5 +1,5 @@
 import { useMutation, useQueryClient } from '@tanstack/react-query'
-import type { CreateGoalInput, UpdateGoalInput } from '@cada-quien/shared/schemas'
+import type { CreateGoalInput, UpdateGoalInput } from '@finance-tdah/shared/schemas'
 import { api } from '@/lib/api'
 import { goalQueryOptions, goalsQueryOptions } from './goals.queries'
 

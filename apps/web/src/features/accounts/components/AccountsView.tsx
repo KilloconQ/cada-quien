@@ -1,5 +1,5 @@
-import type { EnvelopeDTO, FinancialAccountDTO } from '@cada-quien/shared/schemas'
-import { accountSupportsEnvelopes, allocatedCents, unassignedCents } from '@cada-quien/shared/domain'
+import type { EnvelopeDTO, FinancialAccountDTO } from '@finance-tdah/shared/schemas'
+import { accountSupportsEnvelopes, allocatedCents, unassignedCents } from '@finance-tdah/shared/domain'
 import { ChevronRight, Plus, Repeat, Wallet } from 'lucide-react'
 import {
   AppBar,

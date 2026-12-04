@@ -1,7 +1,7 @@
 import { createFileRoute, useNavigate } from '@tanstack/react-router'
 import { useQuery } from '@tanstack/react-query'
 import { Plus, Repeat } from 'lucide-react'
-import { monthlyCostCents, yearlyCostCents } from '@cada-quien/shared/domain'
+import { monthlyCostCents, yearlyCostCents } from '@finance-tdah/shared/domain'
 import { AppBar, Btn, Card, EmptyState, IconButton, Money, PhoneShell, Skeleton, TabBar } from '@/components'
 import { daysAgo, formatDays } from '@/lib/format'
 import { subscriptionsQueryOptions } from '@/features/subscriptions'

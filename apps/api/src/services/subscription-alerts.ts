@@ -1,5 +1,5 @@
 import { and, eq, isNull } from 'drizzle-orm'
-import { DEFAULT_TIME_ZONE, localClock, nextChargeOnOrAfter } from '@cada-quien/shared/domain'
+import { DEFAULT_TIME_ZONE, localClock, nextChargeOnOrAfter } from '@finance-tdah/shared/domain'
 import { db, schema } from '../db/client'
 
 /**

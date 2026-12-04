@@ -6,7 +6,7 @@ import { Hono } from 'hono'
  * filters, row locks, concurrent writers — against a real, migrated Postgres.
  * Opt-in like envelopes.integration.test.ts:
  *
- *   TEST_DATABASE_URL=postgres://… pnpm --filter @cada-quien/api test
+ *   TEST_DATABASE_URL=postgres://… pnpm --filter @finance-tdah/api test
  */
 const TEST_DATABASE_URL = process.env.TEST_DATABASE_URL
 
