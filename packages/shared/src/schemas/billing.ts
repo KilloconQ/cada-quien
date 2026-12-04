@@ -19,5 +19,7 @@ export const adminStatsSchema = z.object({
   expensesLast7Days: z.number(),
   onboarded: z.object({ web: z.number(), ios: z.number() }),
   signupsByDay: z.array(z.object({ day: z.string(), count: z.number() })),
+  /** Per user, distinct days (0-7) with at least one entry logged in the last 7 days. */
+  loggingDays: z.array(z.object({ email: z.string(), days: z.number() })),
 })
 export type AdminStatsDTO = z.infer<typeof adminStatsSchema>
