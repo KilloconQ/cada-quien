@@ -29,6 +29,15 @@ function Admin() {
           </div>
         ))}
       </dl>
+      <h2 className="mt-6 text-[15px] font-medium text-ink">Días con gasto anotado (últimos 7)</h2>
+      <ul className="mt-2 text-[13px] text-ink-mid">
+        {data.loggingDays.map((u) => (
+          <li key={u.email} className="flex justify-between py-1">
+            <span>{u.email}</span>
+            <span className="wf-mono">{u.days}/7</span>
+          </li>
+        ))}
+      </ul>
       <h2 className="mt-6 text-[15px] font-medium text-ink">Registros por día (30 días)</h2>
       <ul className="mt-2 text-[13px] text-ink-mid">
         {data.signupsByDay.map((d) => (

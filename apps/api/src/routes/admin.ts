@@ -19,7 +19,7 @@ export const adminRoute = new Hono<{ Variables: SessionVariables }>()
     const onboarded = (platform: 'web' | 'ios') =>
       n(db.select({ n: count() }).from(schema.userOnboarding).where(sql`${schema.userOnboarding.platform} = ${platform}`))
 
-    const [users, allowlisted, subscribers, active, expenses, web, ios, signups] = await Promise.all([
+    const [users, allowlisted, subscribers, active, expenses, web, ios, signups, logging] = await Promise.all([
       n(db.select({ n: count() }).from(schema.user)),
       env.ALLOWED_EMAILS.length
         ? n(db.select({ n: count() }).from(schema.user).where(inArray(sql`lower(${schema.user.email})`, env.ALLOWED_EMAILS)))
@@ -37,6 +37,13 @@ export const adminRoute = new Hono<{ Variables: SessionVariables }>()
       db.execute<{ day: string; count: number }>(sql`
         select to_char(created_at::date, 'YYYY-MM-DD') as day, count(*)::int as count
         from ${schema.user} where created_at > now() - interval '30 days' group by 1 order by 1`),
+      // The habit metric: days per user with >=1 entry logged (created_at = when they logged, not the backdated date).
+      // ponytail: days are cut in the DB session timezone, not the user's; fine until it matters.
+      db.execute<{ email: string; days: number }>(sql`
+        select u.email, count(distinct e.created_at::date)::int as days
+        from ${schema.user} u
+        left join ${schema.expense} e on e.user_id = u.id and e.created_at > now() - interval '7 days'
+        group by u.id, u.email order by days desc, u.email`),
     ])
     return c.json({
       users,
@@ -46,5 +53,6 @@ export const adminRoute = new Hono<{ Variables: SessionVariables }>()
       expensesLast7Days: expenses,
       onboarded: { web, ios },
       signupsByDay: signups.rows ?? signups,
+      loggingDays: logging.rows ?? logging,
     })
   })
