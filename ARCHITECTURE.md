@@ -111,7 +111,7 @@ Never inside a component. Always co-located with the feature.
 // features/expenses/api/expenses.queries.ts
 import { queryOptions } from '@tanstack/react-query';
 import { fetchValidated } from '@/shared/lib/api';
-import { expenseListSchema } from '@finance-tdah/shared/schemas';
+import { expenseListSchema } from '@cada-quien/shared/schemas';
 
 export const expensesQueryOptions = () =>
   queryOptions({
@@ -246,7 +246,7 @@ Transactional use-cases (multi-table mutations): `createExpense`, `deleteExpense
 
 ## Testing
 
-- vitest 4 is configured in `apps/api`. Run: `pnpm --filter @finance-tdah/api test`.
+- vitest 4 is configured in `apps/api`. Run: `pnpm --filter @cada-quien/api test`.
 - Tests are co-located: `use-cases/create-expense.test.ts` next to `create-expense.ts`.
 - Use-case tests mock repositories with `vi.fn()`. No real Postgres connection needed.
 - Domain functions in `packages/shared/src/domain/` are tested in `packages/shared`.
@@ -270,7 +270,7 @@ Author runs through this before requesting review. Reviewer uses it to verify.
 - [ ] Repository functions always include `userId` in their WHERE clause on user-owned entities
 - [ ] Use-cases are unit-tested (vitest) without Hono or Postgres
 - [ ] `pnpm typecheck` passes at repo root
-- [ ] `pnpm --filter @finance-tdah/api test` passes
+- [ ] `pnpm --filter @cada-quien/api test` passes
 - [ ] All HTTP response shapes and status codes are unchanged
 - [ ] File names are English, kebab-case; error classes are PascalCase ending in `Error`
 - [ ] Wire format `{ "error": "<Spanish message>" }` is preserved verbatim

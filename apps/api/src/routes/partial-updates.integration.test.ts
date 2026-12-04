@@ -5,7 +5,7 @@ import { Hono } from 'hono'
  * A PATCH that doesn't mention a field must leave it alone, against a real, migrated
  * Postgres (opt-in like envelopes.integration.test.ts):
  *
- *   TEST_DATABASE_URL=postgres://… pnpm --filter @finance-tdah/api test
+ *   TEST_DATABASE_URL=postgres://… pnpm --filter @cada-quien/api test
  *
  * The routes spread the parsed patch into the UPDATE, so a default that leaks in from a
  * create schema (Zod 4 keeps `.default()` under `.partial()`) overwrites stored data.

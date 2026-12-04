@@ -1,7 +1,7 @@
 import { useState } from 'react'
 import { useNavigate } from '@tanstack/react-router'
 import { useQuery } from '@tanstack/react-query'
-import type { GroupDetailDTO } from '@finance-tdah/shared/schemas'
+import type { GroupDetailDTO } from '@cada-quien/shared/schemas'
 import { ChevronLeft, LogOut, Pencil, Plus, Trash2, UserPlus } from 'lucide-react'
 import { Btn, IconButton, Money, PhoneShell, Skeleton, TabBar } from '@/components'
 import { errorText } from '@/lib/api'

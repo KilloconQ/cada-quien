@@ -1,7 +1,7 @@
 import { useRef, useState } from 'react'
 import { useNavigate } from '@tanstack/react-router'
 import { X } from 'lucide-react'
-import { parseAmountToCents, signedBalanceForType } from '@finance-tdah/shared/domain'
+import { parseAmountToCents, signedBalanceForType } from '@cada-quien/shared/domain'
 import { AppBar, IconButton, PhoneShell } from '@/components'
 import { errorText } from '@/lib/api'
 import { useCreateAccount } from '../api'

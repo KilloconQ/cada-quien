@@ -1,5 +1,5 @@
 import type { z } from 'zod'
-import type { cardStatementSchema } from '@finance-tdah/shared/schemas'
+import type { cardStatementSchema } from '@cada-quien/shared/schemas'
 import { Money } from '@/components'
 import { formatDateOnly } from '@/lib/format'
 

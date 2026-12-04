@@ -1,7 +1,7 @@
 import { createFileRoute, useNavigate } from '@tanstack/react-router'
 import { useQuery } from '@tanstack/react-query'
 import { Pencil } from 'lucide-react'
-import { costOverDaysCents } from '@finance-tdah/shared/domain'
+import { costOverDaysCents } from '@cada-quien/shared/domain'
 import { AppBar, Btn, Card, EmptyState, IconButton, Money, PhoneShell, TabBar } from '@/components'
 import { daysAgo, formatDateOnly, formatDays, formatMoney } from '@/lib/format'
 import {

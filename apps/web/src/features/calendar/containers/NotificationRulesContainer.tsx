@@ -1,5 +1,5 @@
 import { useQuery } from '@tanstack/react-query'
-import type { NotificationRuleDTO } from '@finance-tdah/shared/schemas'
+import type { NotificationRuleDTO } from '@cada-quien/shared/schemas'
 import { notificationRulesQueryOptions, useSaveNotificationRule } from '../api'
 import { ALERT_LABEL, DAYS_BEFORE_OPTIONS, daysBeforeLabel, hourLabel } from '../labels'
 

@@ -1,6 +1,6 @@
 import { useMutation, useQueryClient } from '@tanstack/react-query'
-import type { AlertKind } from '@finance-tdah/shared/domain'
-import type { CreateIncomeInput, NotificationRuleInput, UpdateIncomeInput } from '@finance-tdah/shared/schemas'
+import type { AlertKind } from '@cada-quien/shared/domain'
+import type { CreateIncomeInput, NotificationRuleInput, UpdateIncomeInput } from '@cada-quien/shared/schemas'
 import { api } from '@/lib/api'
 
 function useRefresh() {

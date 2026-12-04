@@ -5,7 +5,7 @@ import { afterAll, beforeEach, describe, expect, it, vi } from 'vitest'
  * the "logged today" query and the once-a-day claim are SQL. Opt-in like
  * envelopes.integration.test.ts:
  *
- *   TEST_DATABASE_URL=postgres://… pnpm --filter @finance-tdah/api test
+ *   TEST_DATABASE_URL=postgres://… pnpm --filter @cada-quien/api test
  */
 const TEST_DATABASE_URL = process.env.TEST_DATABASE_URL
 

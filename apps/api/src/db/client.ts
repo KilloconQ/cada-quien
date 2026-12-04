@@ -1,6 +1,6 @@
 import { drizzle } from 'drizzle-orm/node-postgres'
 import { Pool } from 'pg'
-import { schema } from '@finance-tdah/shared/db'
+import { schema } from '@cada-quien/shared/db'
 import { env } from '../env'
 
 const pool = new Pool({

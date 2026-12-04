@@ -6,7 +6,7 @@ import {
   pushUnsubscribeSchema,
   registerDeviceSchema,
   unregisterDeviceSchema,
-} from '@finance-tdah/shared/schemas'
+} from '@cada-quien/shared/schemas'
 import { db, schema } from '../db/client'
 import { features } from '../env'
 import { sessionMiddleware, type SessionVariables } from '../middleware/session'

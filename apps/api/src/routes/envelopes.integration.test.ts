@@ -6,7 +6,7 @@ import { Hono } from 'hono'
  * the rules here (row locks, FK cascades, sums across rows) are exactly what
  * a fake db can't show. Opt-in because the suite otherwise needs no database:
  *
- *   TEST_DATABASE_URL=postgres://… pnpm --filter @finance-tdah/api test
+ *   TEST_DATABASE_URL=postgres://… pnpm --filter @cada-quien/api test
  *
  * Every row it creates hangs off throwaway users, deleted afterwards.
  */

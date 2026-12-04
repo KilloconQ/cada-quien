@@ -8,7 +8,7 @@ pnpm workspace monorepo, three packages:
 
 - `apps/api` — Hono server running on **Bun** (`bun --hot src/index.ts`). Auth via better-auth + Drizzle adapter (Postgres).
 - `apps/web` — React 19 + Vite 8 SPA. TanStack Router (file-based, generated tree) + TanStack Query. Tailwind v4.
-- `packages/shared` — single source of truth for **Drizzle schema** (`src/db/schema/`) and **Zod request/response schemas** (`src/schemas/`). Consumed by both apps via `@finance-tdah/shared/{db,schemas,types}`.
+- `packages/shared` — single source of truth for **Drizzle schema** (`src/db/schema/`) and **Zod request/response schemas** (`src/schemas/`). Consumed by both apps via `@cada-quien/shared/{db,schemas,types}`.
 
 Workspace root (`package.json`) drives everything via `pnpm -r --filter=./apps/*` for app-only ops.
 

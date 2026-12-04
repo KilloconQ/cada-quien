@@ -1,5 +1,5 @@
-import type { GoalDTO } from '@finance-tdah/shared/schemas'
-import { jarProgress } from '@finance-tdah/shared/domain'
+import type { GoalDTO } from '@cada-quien/shared/schemas'
+import { jarProgress } from '@cada-quien/shared/domain'
 import { Plus, Target } from 'lucide-react'
 import {
   AppBar,

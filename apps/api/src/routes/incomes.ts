@@ -1,7 +1,7 @@
 import { Hono } from 'hono'
 import { zValidator } from '@hono/zod-validator'
 import { and, asc, eq } from 'drizzle-orm'
-import { createIncomeSchema, idParamSchema, updateIncomeSchema } from '@finance-tdah/shared/schemas'
+import { createIncomeSchema, idParamSchema, updateIncomeSchema } from '@cada-quien/shared/schemas'
 import { db, schema } from '../db/client'
 import { sessionMiddleware, type SessionVariables } from '../middleware/session'
 

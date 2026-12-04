@@ -1,4 +1,4 @@
-# finance-tdah — Design System & Redesign Brief
+# cada-quien — Design System & Redesign Brief
 
 Status: active redesign (2026-07-19). This file is the contract for the professional,
 mobile-first **and** responsive pass. Screens must look intentional on phone, tablet,

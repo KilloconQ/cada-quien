@@ -8,8 +8,8 @@ import {
   createSettlementSchema,
   createSharedExpenseSchema,
   idParamSchema,
-} from '@finance-tdah/shared/schemas'
-import { computeBalances, simplifyDebts, splitEqual } from '@finance-tdah/shared/domain'
+} from '@cada-quien/shared/schemas'
+import { computeBalances, simplifyDebts, splitEqual } from '@cada-quien/shared/domain'
 import { z } from 'zod'
 import { db, schema } from '../db/client'
 import { sessionMiddleware, type SessionVariables } from '../middleware/session'

@@ -1,4 +1,4 @@
-import type { AlertKind, CalendarEventKind, IncomeFrequency } from '@finance-tdah/shared/domain'
+import type { AlertKind, CalendarEventKind, IncomeFrequency } from '@cada-quien/shared/domain'
 
 export const KIND_LABEL: Record<CalendarEventKind, string> = {
   card_payment: 'Pago de tarjeta',

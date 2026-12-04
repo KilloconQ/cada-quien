@@ -1,5 +1,5 @@
 import { useMutation, useQueryClient } from '@tanstack/react-query'
-import type { CreateSubscriptionInput, UpdateSubscriptionInput } from '@finance-tdah/shared/schemas'
+import type { CreateSubscriptionInput, UpdateSubscriptionInput } from '@cada-quien/shared/schemas'
 import { api } from '@/lib/api'
 import { subscriptionsQueryOptions } from './subscriptions.queries'
 

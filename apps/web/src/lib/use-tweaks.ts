@@ -1,5 +1,5 @@
 import { useMutation, useQuery, useQueryClient } from '@tanstack/react-query'
-import type { UpdateProfileInput, UserProfileDTO } from '@finance-tdah/shared/schemas'
+import type { UpdateProfileInput, UserProfileDTO } from '@cada-quien/shared/schemas'
 import { mutations, profileQuery } from './queries'
 
 const DEFAULTS = {

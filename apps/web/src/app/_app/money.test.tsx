@@ -1,7 +1,7 @@
 import { cleanup, render, screen, waitFor, within } from '@testing-library/react'
 import userEvent from '@testing-library/user-event'
 import { afterEach, describe, expect, it, vi } from 'vitest'
-import type { FinancialAccountDTO, GoalDTO, SubscriptionDTO } from '@finance-tdah/shared/schemas'
+import type { FinancialAccountDTO, GoalDTO, SubscriptionDTO } from '@cada-quien/shared/schemas'
 import { BANK, CARD, GOAL, NOW, SUB, SUB_2, account, goal, profileRoute, subscription } from '@/test/fixtures'
 import { fakeApi, json, renderWithQuery } from '@/test/fake-api'
 

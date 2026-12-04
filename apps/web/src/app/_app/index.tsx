@@ -1,7 +1,7 @@
 import { createFileRoute, useNavigate } from '@tanstack/react-router'
 import { useQuery } from '@tanstack/react-query'
 import { ChevronRight, Flame, LifeBuoy, PiggyBank, Plus, Settings } from 'lucide-react'
-import { jarProgress } from '@finance-tdah/shared/domain'
+import { jarProgress } from '@cada-quien/shared/domain'
 import {
   AppBar,
   BigNumber,

@@ -4,7 +4,7 @@ import {
   VAPID_PUBLIC_KEY_BYTES,
   isValidVapidPrivateKey,
   isValidVapidPublicKey,
-} from '@finance-tdah/shared/domain'
+} from '@cada-quien/shared/domain'
 
 export type VapidStatus = { enabled: true } | { enabled: false; problem: string }
 
