@@ -7,14 +7,14 @@ import {
   updateExpenseSchema,
   voiceTranscriptSchema,
   type ParsedVoiceExpense,
-} from '@finance-tdah/shared/schemas'
+} from '@cada-quien/shared/schemas'
 import {
   envelopeDeltaCents,
   sourceBalanceDeltaCents,
   spendsLockedMoney,
   unassignedCents,
   type AccountEnvelopeState,
-} from '@finance-tdah/shared/domain'
+} from '@cada-quien/shared/domain'
 import { db, schema, type Tx } from '../db/client'
 import { sessionMiddleware, type SessionVariables } from '../middleware/session'
 import { parseVoiceTranscript } from '../services/voice-parser'

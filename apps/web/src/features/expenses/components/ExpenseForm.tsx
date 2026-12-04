@@ -1,6 +1,6 @@
 import { AmountInput } from '@/components/AmountInput'
 import { useEffect, useState } from 'react'
-import { allocatedCents, unassignedCents } from '@finance-tdah/shared/domain'
+import { allocatedCents, unassignedCents } from '@cada-quien/shared/domain'
 import { Btn, Chip } from '@/components'
 import { formatMoney } from '@/lib/format'
 import { useSavingLabel } from '@/lib/use-online'

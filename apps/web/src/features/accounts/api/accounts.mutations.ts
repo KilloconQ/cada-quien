@@ -1,5 +1,5 @@
 import { useMutation, useQueryClient } from '@tanstack/react-query'
-import type { CreateFinancialAccountInput, UpdateFinancialAccountInput } from '@finance-tdah/shared/schemas'
+import type { CreateFinancialAccountInput, UpdateFinancialAccountInput } from '@cada-quien/shared/schemas'
 import { api } from '@/lib/api'
 
 export function useCreateAccount() {

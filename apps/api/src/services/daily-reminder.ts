@@ -1,5 +1,5 @@
 import { and, eq, exists, isNull, lt, or, sql } from 'drizzle-orm'
-import { dailyReminderDue, localClock } from '@finance-tdah/shared/domain'
+import { dailyReminderDue, localClock } from '@cada-quien/shared/domain'
 import { db, schema } from '../db/client'
 import { features } from '../env'
 import { logger } from '../lib/logger'

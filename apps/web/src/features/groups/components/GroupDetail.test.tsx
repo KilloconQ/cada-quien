@@ -1,7 +1,7 @@
 import { cleanup, render, screen, waitFor, within } from '@testing-library/react'
 import userEvent from '@testing-library/user-event'
 import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest'
-import type { GroupDetailDTO } from '@finance-tdah/shared/schemas'
+import type { GroupDetailDTO } from '@cada-quien/shared/schemas'
 import { NOW, profileRoute } from '@/test/fixtures'
 import { fakeApi, json, renderWithQuery } from '@/test/fake-api'
 

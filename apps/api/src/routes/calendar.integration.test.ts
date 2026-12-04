@@ -4,7 +4,7 @@ import { Hono } from 'hono'
 /**
  * /incomes and /calendar on a real, migrated Postgres (opt-in like the other integration tests):
  *
- *   TEST_DATABASE_URL=postgres://… pnpm --filter @finance-tdah/api test
+ *   TEST_DATABASE_URL=postgres://… pnpm --filter @cada-quien/api test
  */
 const TEST_DATABASE_URL = process.env.TEST_DATABASE_URL
 

@@ -1,7 +1,7 @@
 import { Hono } from 'hono'
 import { zValidator } from '@hono/zod-validator'
 import { eq, inArray } from 'drizzle-orm'
-import { completeOnboardingSchema, updateProfileSchema } from '@finance-tdah/shared/schemas'
+import { completeOnboardingSchema, updateProfileSchema } from '@cada-quien/shared/schemas'
 import { db, schema } from '../db/client'
 import { clientPlatform } from '../lib/client-platform'
 import { sessionMiddleware, type SessionVariables } from '../middleware/session'

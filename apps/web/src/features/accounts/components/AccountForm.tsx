@@ -1,6 +1,6 @@
 import { AmountInput } from '@/components/AmountInput'
 import { useState } from 'react'
-import type { AccountType } from '@finance-tdah/shared/domain'
+import type { AccountType } from '@cada-quien/shared/domain'
 import { Btn } from '@/components'
 import { cn } from '@/lib/cn'
 import { useSavingLabel } from '@/lib/use-online'

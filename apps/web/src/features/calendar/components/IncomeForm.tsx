@@ -1,5 +1,5 @@
 import { useState } from 'react'
-import { amountFormatError, parseAmountToCents, type IncomeFrequency } from '@finance-tdah/shared/domain'
+import { amountFormatError, parseAmountToCents, type IncomeFrequency } from '@cada-quien/shared/domain'
 import { AmountInput } from '@/components/AmountInput'
 import { Btn, Chip } from '@/components'
 import { useSavingLabel } from '@/lib/use-online'

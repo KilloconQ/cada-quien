@@ -5,7 +5,7 @@ import {
   createFinancialAccountSchema,
   idParamSchema,
   updateFinancialAccountSchema,
-} from '@finance-tdah/shared/schemas'
+} from '@cada-quien/shared/schemas'
 import {
   allocatedCents,
   cardStatement,
@@ -13,7 +13,7 @@ import {
   localClock,
   signedBalanceForType,
   spendsLockedMoney,
-} from '@finance-tdah/shared/domain'
+} from '@cada-quien/shared/domain'
 import { db, schema } from '../db/client'
 import { money } from '../lib/money'
 import { sessionMiddleware, type SessionVariables } from '../middleware/session'

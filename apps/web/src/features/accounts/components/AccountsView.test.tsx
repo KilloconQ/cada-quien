@@ -1,6 +1,6 @@
 import { cleanup, render, screen } from '@testing-library/react'
 import { afterEach, describe, expect, it, vi } from 'vitest'
-import type { EnvelopeDTO, FinancialAccountDTO } from '@finance-tdah/shared/schemas'
+import type { EnvelopeDTO, FinancialAccountDTO } from '@cada-quien/shared/schemas'
 import { AccountsView } from './AccountsView'
 
 vi.mock('@/components/TabBar', () => ({ TabBar: () => null }))

@@ -1,6 +1,6 @@
 import { useCallback, useEffect, useState } from 'react'
 import { useMutation } from '@tanstack/react-query'
-import { isValidVapidPublicKey } from '@finance-tdah/shared/domain'
+import { isValidVapidPublicKey } from '@cada-quien/shared/domain'
 import { api } from '@/lib/api'
 
 const VAPID_PUBLIC_KEY = import.meta.env.VITE_VAPID_PUBLIC_KEY as string | undefined

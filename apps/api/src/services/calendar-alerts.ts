@@ -1,5 +1,5 @@
 import { and, eq, inArray, isNull } from 'drizzle-orm'
-import { DEFAULT_TIME_ZONE, dueAlerts, localClock, resolveAlertRules, type DueAlert } from '@finance-tdah/shared/domain'
+import { DEFAULT_TIME_ZONE, dueAlerts, localClock, resolveAlertRules, type DueAlert } from '@cada-quien/shared/domain'
 import { db, schema } from '../db/client'
 import { features } from '../env'
 import { logger } from '../lib/logger'

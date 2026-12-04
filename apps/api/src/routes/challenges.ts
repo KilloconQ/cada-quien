@@ -4,7 +4,7 @@ import { and, desc, eq, isNull, sql } from 'drizzle-orm'
 import {
   createChallengeSchema,
   idParamSchema,
-} from '@finance-tdah/shared/schemas'
+} from '@cada-quien/shared/schemas'
 import { db, schema } from '../db/client'
 import { sessionMiddleware, type SessionVariables } from '../middleware/session'
 

@@ -1,6 +1,6 @@
 import { z } from 'zod'
 import { queryOptions } from '@tanstack/react-query'
-import { expenseSchema } from '@finance-tdah/shared/schemas'
+import { expenseSchema } from '@cada-quien/shared/schemas'
 import { fetchValidated } from '@/lib/api'
 
 export const expensesQueryOptions = () =>

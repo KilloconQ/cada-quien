@@ -12,7 +12,7 @@ import {
   type CreateChallengeInput,
   type CompleteOnboardingInput,
   type UpdateProfileInput,
-} from '@finance-tdah/shared/schemas'
+} from '@cada-quien/shared/schemas'
 import { api, fetchValidated } from './api'
 
 export const homeSummaryQuery = () =>

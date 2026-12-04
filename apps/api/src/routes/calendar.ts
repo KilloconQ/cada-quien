@@ -1,8 +1,8 @@
 import { Hono } from 'hono'
 import { zValidator } from '@hono/zod-validator'
 import { and, eq, isNull } from 'drizzle-orm'
-import { calendarEvents, DEFAULT_TIME_ZONE, localClock } from '@finance-tdah/shared/domain'
-import { calendarQuerySchema } from '@finance-tdah/shared/schemas'
+import { calendarEvents, DEFAULT_TIME_ZONE, localClock } from '@cada-quien/shared/domain'
+import { calendarQuerySchema } from '@cada-quien/shared/schemas'
 import { db, schema } from '../db/client'
 import { sessionMiddleware, type SessionVariables } from '../middleware/session'
 
