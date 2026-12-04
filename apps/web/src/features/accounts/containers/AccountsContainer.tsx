@@ -1,6 +1,6 @@
 import { useNavigate } from '@tanstack/react-router'
 import { useQuery } from '@tanstack/react-query'
-import { lockedInEnvelopesCents, netWorth } from '@cada-quien/shared/domain'
+import { lockedInEnvelopesCents, netWorth } from '@finance-tdah/shared/domain'
 import { envelopesQueryOptions } from '@/features/envelopes'
 import { goalsQueryOptions } from '@/features/goals'
 import { useTweaks } from '@/lib/use-tweaks'

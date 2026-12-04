@@ -5,7 +5,7 @@ import {
   createSubscriptionSchema,
   idParamSchema,
   updateSubscriptionSchema,
-} from '@cada-quien/shared/schemas'
+} from '@finance-tdah/shared/schemas'
 import { db, schema } from '../db/client'
 import { sessionMiddleware, type SessionVariables } from '../middleware/session'
 

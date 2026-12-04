@@ -1,6 +1,6 @@
 import { AmountInput } from '@/components/AmountInput'
 import { useRef, useState } from 'react'
-import { parseAmountToCents } from '@cada-quien/shared/domain'
+import { parseAmountToCents } from '@finance-tdah/shared/domain'
 import { createFileRoute, useNavigate } from '@tanstack/react-router'
 import { useMutation } from '@tanstack/react-query'
 import { AppBar, PhoneShell, TabBar, Btn } from '@/components'

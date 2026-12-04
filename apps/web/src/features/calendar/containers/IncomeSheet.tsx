@@ -1,5 +1,5 @@
 import { useState } from 'react'
-import type { IncomeDTO } from '@cada-quien/shared/schemas'
+import type { IncomeDTO } from '@finance-tdah/shared/schemas'
 import { Sheet } from '@/components'
 import { errorText } from '@/lib/api'
 import { useCreateIncome, useDeleteIncome, useUpdateIncome } from '../api'

@@ -6,12 +6,12 @@ import {
   createEnvelopeSchema,
   idParamSchema,
   updateEnvelopeSchema,
-} from '@cada-quien/shared/schemas'
+} from '@finance-tdah/shared/schemas'
 import {
   envelopeAdjustmentError,
   unassignedCents,
   type EnvelopeAdjustmentError,
-} from '@cada-quien/shared/domain'
+} from '@finance-tdah/shared/domain'
 import { db, schema, type Tx } from '../db/client'
 import { money } from '../lib/money'
 import { sessionMiddleware, type SessionVariables } from '../middleware/session'

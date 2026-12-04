@@ -1,7 +1,7 @@
 import { AmountInput } from '@/components/AmountInput'
 import { useState } from 'react'
 import { Package, Pencil, Plus, Trash2 } from 'lucide-react'
-import type { EnvelopeDTO, FinancialAccountDTO } from '@cada-quien/shared/schemas'
+import type { EnvelopeDTO, FinancialAccountDTO } from '@finance-tdah/shared/schemas'
 import {
   accountSupportsEnvelopes,
   allocatedCents,
@@ -9,7 +9,7 @@ import {
   parseAmountToCents,
   unassignedCents,
   type EnvelopeAdjustmentError,
-} from '@cada-quien/shared/domain'
+} from '@finance-tdah/shared/domain'
 import { errorText } from '@/lib/api'
 import { AppBar, Btn, Card, Chip, EmptyState, IconButton, Money, PhoneShell, SectionHeader } from '@/components'
 import { formatMoney } from '@/lib/format'

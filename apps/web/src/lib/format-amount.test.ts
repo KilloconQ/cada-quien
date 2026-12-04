@@ -1,4 +1,4 @@
-import { parseAmountToCents } from '@cada-quien/shared/domain'
+import { parseAmountToCents } from '@finance-tdah/shared/domain'
 import { describe, expect, it } from 'vitest'
 import { formatAmountInput } from './format'
 

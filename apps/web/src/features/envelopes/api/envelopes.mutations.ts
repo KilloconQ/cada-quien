@@ -1,5 +1,5 @@
 import { useMutation, useQueryClient } from '@tanstack/react-query'
-import type { CreateEnvelopeInput, UpdateEnvelopeInput } from '@cada-quien/shared/schemas'
+import type { CreateEnvelopeInput, UpdateEnvelopeInput } from '@finance-tdah/shared/schemas'
 import { api } from '@/lib/api'
 import { envelopesQueryOptions } from './envelopes.queries'
 

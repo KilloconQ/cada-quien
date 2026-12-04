@@ -1,4 +1,4 @@
-import type { EnvelopeDTO, FinancialAccountDTO, GoalDTO, SubscriptionDTO } from '@cada-quien/shared/schemas'
+import type { EnvelopeDTO, FinancialAccountDTO, GoalDTO, SubscriptionDTO } from '@finance-tdah/shared/schemas'
 import { json } from './fake-api'
 
 export const NOW = '2026-10-05T12:00:00.000Z'

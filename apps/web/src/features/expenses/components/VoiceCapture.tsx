@@ -1,4 +1,4 @@
-import type { ParsedVoiceExpense } from '@cada-quien/shared/schemas'
+import type { ParsedVoiceExpense } from '@finance-tdah/shared/schemas'
 import { Btn, Hello, MicButton } from '@/components'
 
 interface VoiceCaptureProps {

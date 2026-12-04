@@ -5,7 +5,7 @@ import { Hono } from 'hono'
  * Editing an account's balance against its envelopes, on a real, migrated
  * Postgres (opt-in like envelopes.integration.test.ts):
  *
- *   TEST_DATABASE_URL=postgres://… pnpm --filter @cada-quien/api test
+ *   TEST_DATABASE_URL=postgres://… pnpm --filter @finance-tdah/api test
  *
  * An envelope earmarks money the account holds, so the account can't be left
  * with less than its envelopes hold.

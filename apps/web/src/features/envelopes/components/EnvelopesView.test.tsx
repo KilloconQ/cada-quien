@@ -1,7 +1,7 @@
 import { cleanup, render, screen, within } from '@testing-library/react'
 import userEvent from '@testing-library/user-event'
 import { afterEach, describe, expect, it, vi } from 'vitest'
-import type { EnvelopeDTO, FinancialAccountDTO } from '@cada-quien/shared/schemas'
+import type { EnvelopeDTO, FinancialAccountDTO } from '@finance-tdah/shared/schemas'
 import { EnvelopesView } from './EnvelopesView'
 
 const NOW = '2026-09-28T12:00:00.000Z'

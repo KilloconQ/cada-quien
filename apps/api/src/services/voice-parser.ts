@@ -1,4 +1,4 @@
-import type { ParsedVoiceExpense } from '@cada-quien/shared/schemas'
+import type { ParsedVoiceExpense } from '@finance-tdah/shared/schemas'
 
 const CATEGORY_KEYWORDS: Record<string, string[]> = {
   café: ['café', 'cafe', 'starbucks', 'latte', 'capuchino', 'cielito'],

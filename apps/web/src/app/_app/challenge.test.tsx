@@ -3,7 +3,7 @@ import userEvent from '@testing-library/user-event'
 import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest'
 import { profileRoute, NOW } from '@/test/fixtures'
 import { fakeApi, json, renderWithQuery } from '@/test/fake-api'
-import type { ChallengeDTO } from '@cada-quien/shared/schemas'
+import type { ChallengeDTO } from '@finance-tdah/shared/schemas'
 
 const { navigate } = vi.hoisted(() => ({ navigate: vi.fn() }))
 vi.mock('@tanstack/react-router', () => ({

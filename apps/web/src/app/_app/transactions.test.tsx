@@ -1,7 +1,7 @@
 import { cleanup, render, screen, waitFor, within } from '@testing-library/react'
 import userEvent from '@testing-library/user-event'
 import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest'
-import type { ExpenseDTO } from '@cada-quien/shared/schemas'
+import type { ExpenseDTO } from '@finance-tdah/shared/schemas'
 import { BANK, NOW, profileRoute } from '@/test/fixtures'
 import { fakeApi, json, renderWithQuery } from '@/test/fake-api'
 

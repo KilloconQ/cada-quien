@@ -1,6 +1,6 @@
 import { Hono } from 'hono'
 import { and, eq, gte, sum } from 'drizzle-orm'
-import { netWorth } from '@cada-quien/shared/domain'
+import { netWorth } from '@finance-tdah/shared/domain'
 import { db, schema } from '../db/client'
 import { sessionMiddleware, type SessionVariables } from '../middleware/session'
 

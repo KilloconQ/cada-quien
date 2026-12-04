@@ -1,7 +1,7 @@
 import { Hono } from 'hono'
 import { zValidator } from '@hono/zod-validator'
 import { and, count, desc, eq, gt, sql } from 'drizzle-orm'
-import { addMemberSchema, idParamSchema } from '@cada-quien/shared/schemas'
+import { addMemberSchema, idParamSchema } from '@finance-tdah/shared/schemas'
 import { db, schema } from '../db/client'
 import { sessionMiddleware, type SessionVariables } from '../middleware/session'
 import { sendAppInvitationEmail } from '../services/invitation-email'

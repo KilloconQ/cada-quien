@@ -4,7 +4,7 @@ import { afterAll, describe, expect, it, vi } from 'vitest'
  * Native clients (the iOS app) authenticate with a bearer token instead of the
  * cookie. Opt-in like the other integration tests:
  *
- *   TEST_DATABASE_URL=postgres://… pnpm --filter @cada-quien/api test
+ *   TEST_DATABASE_URL=postgres://… pnpm --filter @finance-tdah/api test
  */
 const TEST_DATABASE_URL = process.env.TEST_DATABASE_URL
 

@@ -1,4 +1,4 @@
-import type { AccountType } from '@cada-quien/shared/domain'
+import type { AccountType } from '@finance-tdah/shared/domain'
 
 type StatementDays = { ok: true; cutoffDay: number | null; paymentDay: number | null } | { ok: false; error: string }
 

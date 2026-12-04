@@ -3,7 +3,7 @@ import type {
   CreateExpenseInput,
   ParsedVoiceExpense,
   UpdateExpenseInput,
-} from '@cada-quien/shared/schemas'
+} from '@finance-tdah/shared/schemas'
 import { api } from '@/lib/api'
 import { expensesQueryOptions } from './expenses.queries'
 
