@@ -1,5 +1,14 @@
 # Changelog
 
+## [0.1.6](https://github.com/KilloconQ/cada-quien/compare/v0.1.5...v0.1.6) (2026-12-04)
+
+
+### Features
+
+* **admin:** show days with a logged entry per user over the last 7 days ([66cdde4](https://github.com/KilloconQ/cada-quien/commit/66cdde475231c3c0ba4e54c5f4efcad7cdd37397))
+* **admin:** show days with a logged entry per user over the last 7 days ([8498acc](https://github.com/KilloconQ/cada-quien/commit/8498accd8f26359bd43921ba14af4d2e851a9e39))
+* report errors to Sentry in api and web ([#68](https://github.com/KilloconQ/cada-quien/issues/68)) ([2bed82b](https://github.com/KilloconQ/cada-quien/commit/2bed82b4bdc8edbe31b836034997870834b8d21d))
+
 ## [0.1.5](https://github.com/KilloconQ/finance-tdah/compare/v0.1.4...v0.1.5) (2026-11-25)
 
 
